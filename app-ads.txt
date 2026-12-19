@@ -172,7 +172,7 @@ conversantmedia.com, 100269, RESELLER, 03113cd04947736d
 rubiconproject.com, 27714, RESELLER, 0bfd66d529a55807
 
 # Appodeal mediation (Rocket Craft: Space Mission, Android)
-appodeal.com, 253504, DIRECT
+appodeal.com, 443669, DIRECT
 bidmachine.io,1,DIRECT
 bidmachine.io,466,DIRECT
 google.com, pub-1165868533288337, DIRECT, f08c47fec0942fa0
@@ -2475,3 +2475,102 @@ admatic.de, ade-pub-1044423220, RESELLER, uufps1dh5stc6euk
 adyoulike.com, 721f20f70910d379981dc19ec5da709f, RESELLER
 axonix.com, 59204, RESELLER
 bidmachine.io, 1939, DIRECT
+# Appodeal dashboard list (19.12.2026): lines missing above
+152media.info, 152M312, RESELLER
+152media.info, 152M499, RESELLER
+152media.info,152M1093,RESELLER
+152media.info,152M1133,RESELLER
+adcolony.com,29b7f4a14dc689eb,RESELLER
+adform.com,2664,RESELLER,9f5210a2f0999e32
+adform.com,2671,RESELLER,9f5210a2f0999e32
+adform.com,2904,RESELLER,9f5210a2f0999e32
+adform.com,3317,RESELLER,9f5210a2f0999e32
+adsphere360.com, 1042770, RESELLER
+adyoulike.com,76375ac0f5abb5a550c87326b9063b59,RESELLER,4ad745ead2958bf7
+adyoulike.com,a2226c27fc2a6773f6a2b365e013513a,RESELLER
+adyoulike.com,f78b24039641337f06634ab9a3da4b48,RESELLER,4ad745ead2958bf7
+algorix.co,604550,RESELLER
+app-stock.com,343264,RESELLER,ed8c126ea5971415
+appnexus.com, 6849, RESELLER, f5ab79cb980f11d1
+appnexus.com,12622,RESELLER,f5ab79cb980f11d1
+appnexus.com,13293,RESELLER,f5ab79cb980f11d1
+appnexus.com,4052,RESELLER
+axonix.com, 57264, RESELLER, bc385f2b4a87b721
+bigo.sg,y0hkbizzwn,DIRECT
+bigo.sg,y0hkbizzwn,RESELLER
+dauup.com,34142,RESELLER
+freewheel.tv,1137745,RESELLER,74e8e47458f74754
+freewheel.tv,1138513,RESELLER,74e8e47458f74754
+freewheel.tv,1601610,RESELLER,74e8e47458f74754
+freewheel.tv,1604590,RESELLER,74e8e47458f74754
+freewheel.tv,1604595,RESELLER,74e8e47458f74754
+google.com, pub-5060663379040713, RESELLER, f08c47fec0942fa1
+google.com,pub-2930805104418204,RESELLER
+google.com,pub-7955322303263231,RESELLER,f08c47fec0942fa0
+iion.io,10162,RESELLER,013a29748465dc57
+indexexchange.com,186081,RESELLER,50b1c356f2c5c8fc
+indexexchange.com,194730,RESELLER
+inmobi.com,22e5354e453f49348325184e25464adb,RESELLER,83e75a7ae333ca9d
+loopme.com,10287,RESELLER
+markappmedia.site,C-1054,RESELLER,1ddf21e4cc2e32a1
+mars.media,1010463,RESELLER,8624339f102fb076
+media.net,8CU12AQ1Y,RESELLER,818f58666cabc936
+media.net,8CU43768M,RESELLER,818f58666cabc936
+media.net,8CU76268D,RESELLER,818f58666cabc936
+media.net,8CU9B72O6,RESELLER,818f58666cabc936
+media.net,8CUI89K0D,RESELLER,818f58666cabc936
+media.net,8CUSC3UJ7,RESELLER
+mintegral.com,10005,RESELLER,0aeed750c80d6423
+onetag.com,8668c16092f01e8,RESELLER,0bfd66d529a55807
+playdigo.com,1988,RESELLER
+playdigo.com,2041,RESELLER
+programmaticx.ai,6845438,RESELLER,b42d42eb28400efa
+pubmatic.com,159277,RESELLER
+pubmatic.com,159668,RESELLER
+risecodes.com,663cba61d3708c000172de04,RESELLER,79929e88b2ba73bc
+risecodes.com,685c25b72cb7980001e4ff27,RESELLER,79929e88b2ba73bc
+rubiconproject.com, 20086, RESELLER, 0bfd66d529a5
+rubiconproject.com,15268,RESELLER
+rubiconproject.com,20086,RESELLER,0bfd66d529a55807
+sharethrough.com,FTVCT81v,RESELLER,d53b998a7bd4ecd2
+smartadserver.com, 4998, RESELLER, 060d053dcf45cbf3
+smartadserver.com,3713,RESELLER
+smartadserver.com,3817,RESELLER,060d053dcf45cbf3
+smartadserver.com,4052,RESELLER,060d053dcf45cbf3
+smartadserver.com,4140,RESELLER,060d053dcf45cbf3
+smartadserver.com,4190,RESELLER
+smartadserver.com,4284,RESELLER,060d053dcf45cbf3
+smartadserver.com,4343,RESELLER,060d053dcf45cbf3
+smartadserver.com,4456,RESELLER,060d053dcf45cbf3
+smartadserver.com,4568,RESELLER
+smartadserver.com,4926,RESELLER
+smartadserver.com,5026,RESELLER,060d053dcf45cbf3
+smartadserver.com,5450,RESELLER
+smartyads.com,100115,RESELLER,fd2bde0ff2e62c5d
+smartyads.com,300045,RESELLER
+smartyads.com,368,RESELLER
+unrulymedia.com,476748946,RESELLER,98c21ef9a666c68b
+verve.com, 15503, RESELLER, 0c8f5958fc2d6270
+video.unrulymedia.com, 158727213, RESELLER
+video.unrulymedia.com, 2444764291, RESELLER
+video.unrulymedia.com, 2564526802, RESELLER, 6f752381ad5ec0e5
+video.unrulymedia.com,123476257,RESELLER,6f752381ad5ec0e5
+video.unrulymedia.com,169764768,RESELLER,98c21ef9a666c68b
+video.unrulymedia.com,2564526802,RESELLER,98c21ef9a666c68b
+video.unrulymedia.com,3383599585,RESELLER,a670c89d4a324e47
+video.unrulymedia.com,3634565696,RESELLER,98c21ef9a666c68b
+video.unrulymedia.com,3855144660485329163,RESELLER,98c21ef9a666c68b
+video.unrulymedia.com,3881266972,RESELLER,98c21ef9a666c68b
+video.unrulymedia.com,389957698,RESELLER,98c21ef9a666c68b
+video.unrulymedia.com,3948367200,RESELLER
+video.unrulymedia.com,475093422,RESELLER
+video.unrulymedia.com,476748946,RESELLER,98c21ef9a666c68b
+video.unrulymedia.com,645663965,RESELLER,98c21ef9a666c68b
+xad.com,241,RESELLER,81cbf0a75a5e0e9a
+xandr.com,13799,RESELLER,f5ab79cb980f11d1
+xandr.com,14082,RESELLER,f5ab79cb980f11d1
+xandr.com,15769,RESELLER,f5ab79cb980f11d1
+xandr.com,15840,RESELLER,f5ab79cb980f11d1
+xandr.com,7353,RESELLER,f5ab79cb980f11d1
+yieldmo.com,2754490424016969782,RESELLER,6a92c77cfc3d2258
+yieldmo.com,2807970144171533194,RESELLER,6a92c77cfc3d2258
