@@ -2496,6 +2496,7 @@ appnexus.com,12622,RESELLER,f5ab79cb980f11d1
 appnexus.com,13293,RESELLER,f5ab79cb980f11d1
 appnexus.com,4052,RESELLER
 axonix.com, 57264, RESELLER, bc385f2b4a87b721
+bigo.sg,xfxi9tac0a,DIRECT
 bigo.sg,y0hkbizzwn,DIRECT
 bigo.sg,y0hkbizzwn,RESELLER
 dauup.com,34142,RESELLER
